@@ -1,0 +1,8 @@
+# Private — never publish the CV on the public site
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
