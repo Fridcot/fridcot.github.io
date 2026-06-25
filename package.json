@@ -1,0 +1,14 @@
+{
+  "name": "smp-grzegorz-zabek-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "B2B landing page for SMP Grzegorz Ząbek",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./assets/styles.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./assets/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
